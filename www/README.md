@@ -58,7 +58,7 @@ Dish cards are defined in `index.html`. Each card has a full-size image path and
 
 - Put large dish photos in `images/dishes/`
 - Put optimized gallery thumbnails in `images/thumbnails/`
-- Keep `images/dish-placeholder.svg` as the fallback artwork
+- Keep `images/thumbnails/dish-placeholder.svg` as the fallback artwork
 - Update the matching card in `index.html` if a filename or image format changes
 
-If a full-size or thumbnail image is missing, the gallery uses `images/dish-placeholder.svg` as its fallback.
+If a full-size or thumbnail image is missing, the gallery uses `images/thumbnails/dish-placeholder.svg` as its fallback.
