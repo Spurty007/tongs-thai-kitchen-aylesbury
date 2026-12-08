@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
-  <rect width="800" height="600" fill="#F0E9DC"/>
-  <circle cx="400" cy="285" r="151" fill="#FFFDF8" stroke="#DFD9CB" stroke-width="3"/>
-  <circle cx="400" cy="285" r="122" fill="#F6F1E7" stroke="#E8DFD0" stroke-width="2"/>
-  <path d="M351 292c18-35 45-52 78-51 26 1 43 14 57 37-21-9-39-5-51 9-16 19-38 25-64 17-11-3-18-7-20-12Z" fill="#D7673F" opacity=".72"/>
-  <path d="M365 256c14-25 34-40 59-42-9 13-13 25-11 38M430 325c17-17 37-24 60-20-13 10-21 21-24 35M344 327c-15-17-35-25-57-23 12 10 19 21 21 35" stroke="#2E493B" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" opacity=".62"/>
-  <path d="M400 386v43m-89 16h178" stroke="#BFB4A2" stroke-linecap="round" stroke-width="3"/>
-  <text x="400" y="493" fill="#75796C" font-family="Arial, sans-serif" font-size="21" letter-spacing="3" text-anchor="middle">PHOTO COMING SOON</text>
-</svg>
