@@ -9,6 +9,7 @@
       content="A little taste of Thailand, served from our home kitchen. Ask about a visit to Tong's Thai Kitchen."
     >
     <title>Tong’s Thai Kitchen - Aylesbury</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -27,6 +28,7 @@
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#our-table">Our table</a>
         <a href="#menu">Menu</a>
+        <a href="#catering">Catering</a>
         <a href="#dish-gallery">Dish photos</a>
         <a href="#booking">Plan a visit</a>
         <a href="#classes">Cooking classes</a>
@@ -80,7 +82,7 @@
             alt="Tong at Tong's Thai Kitchen"
           >
         </div>
-        <div class="hero-index" aria-hidden="true">01 / 06</div>
+        <div class="hero-index" aria-hidden="true">01 / 07</div>
       </section>
 
       <section class="intro section-wrap" id="our-table">
@@ -228,11 +230,69 @@
         </div>
       </section>
 
+      <section class="catering-section" id="catering">
+        <div class="catering-inner">
+          <div class="catering-copy">
+            <div class="intro-label catering-label">
+              <span class="section-number">03</span>
+              <span class="eyebrow">For gatherings big and small</span>
+            </div>
+            <h2>Thai food,<br><em>to share.</em></h2>
+            <p>
+              Bring the flavors of Tong's Thai Kitchen to your office, party,
+              celebration, or family gathering. Tell us about your event and
+              we’ll help you plan a menu that suits your guests.
+            </p>
+            <ul class="catering-details" aria-label="Catering options">
+              <li><span aria-hidden="true">01</span>Private parties</li>
+              <li><span aria-hidden="true">02</span>Office lunches</li>
+              <li><span aria-hidden="true">03</span>Celebrations</li>
+            </ul>
+            <a class="email-link" href="mailto:tongs.thai.kitchen.aylesbury@gmail.com">Email about catering</a>
+          </div>
+
+          <form class="booking-form inquiry-form catering-form" id="catering-form" data-inquiry-type="catering">
+            <div class="form-row">
+              <label>
+                Your name
+                <input name="name" type="text" autocomplete="name" placeholder="How should we greet you?" required>
+              </label>
+              <label>
+                Your email
+                <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+            </div>
+            <label>
+              Mobile number <span class="optional">(optional)</span>
+              <input name="mobile" type="tel" autocomplete="tel" placeholder="+44 7...">
+            </label>
+            <div class="form-row">
+              <label>
+                Event date
+                <input name="date" type="date" required>
+              </label>
+              <label>
+                Number of guests
+                <input name="guests" type="number" min="1" max="200" placeholder="For example, 25" required>
+              </label>
+            </div>
+            <label>
+              A note for Tong <span class="optional">(optional)</span>
+              <textarea name="notes" rows="3" placeholder="Dietary needs, menu ideas, budget, or anything else we should know"></textarea>
+            </label>
+            <button class="button button-accent" type="submit">Send catering inquiry <span aria-hidden="true">→</span></button>
+            <p class="form-note">This is an inquiry, not a confirmed booking.</p>
+            <p class="form-status" aria-live="polite"></p>
+            <noscript><p class="form-note">Please email your event details to <a href="mailto:tongs.thai.kitchen.aylesbury@gmail.com">tongs.thai.kitchen.aylesbury@gmail.com</a>.</p></noscript>
+          </form>
+        </div>
+      </section>
+
       <section class="classes-section" id="classes">
         <div class="classes-inner">
           <div class="classes-heading">
             <div class="intro-label classes-label">
-              <span class="section-number">03</span>
+              <span class="section-number">04</span>
               <span class="eyebrow">From Tong's kitchen</span>
             </div>
             <h2>Learn to cook<br><em>Thai food.</em></h2>
@@ -287,7 +347,7 @@
         <div class="booking-inner">
           <div class="booking-copy">
             <div class="intro-label booking-label">
-              <span class="section-number">04</span>
+              <span class="section-number">05</span>
               <span class="eyebrow">Come sit with us</span>
             </div>
             <h2>Let's make<br>a date <em>for dinner.</em></h2>
@@ -349,7 +409,7 @@
         <div class="dish-gallery-inner">
           <div class="dish-gallery-heading">
             <div class="intro-label dish-gallery-label">
-              <span class="section-number">05</span>
+              <span class="section-number">06</span>
               <span class="eyebrow">A closer look</span>
             </div>
             <h2>Our dishes,<br><em>pictured.</em></h2>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tongs-thai-kitchen-aylesbury.co.uk/sitemap.xml
