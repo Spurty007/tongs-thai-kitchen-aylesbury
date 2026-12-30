@@ -157,14 +157,17 @@ inquiryForms.forEach((form) => {
     const formStatus = form.querySelector(".form-status");
     const formData = new FormData(form);
     const isClassInquiry = form.dataset.inquiryType === "cooking-class";
+    const isCateringInquiry = form.dataset.inquiryType === "catering";
     const subject = isClassInquiry
       ? "Cooking class inquiry"
-      : "Meal booking inquiry";
+      : isCateringInquiry
+        ? "Catering inquiry"
+        : "Meal booking inquiry";
     const body = [
       `Name: ${formData.get("name")}`,
       `Email: ${formData.get("email")}`,
       `Mobile number: ${formData.get("mobile") || "Not provided"}`,
-      `Preferred date: ${formData.get("date")}`,
+      `${isCateringInquiry ? "Event date" : "Preferred date"}: ${formData.get("date")}`,
       `${isClassInquiry ? "Number of learners" : "Number of guests"}: ${formData.get("guests")}`,
       "",
       "Note:",
