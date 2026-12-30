@@ -517,6 +517,78 @@ h2 em {
   font-weight: 700;
 }
 
+.catering-section {
+  padding: clamp(52px, 6vw, 68px) 12%;
+  border-top: 1px solid #dce1d7;
+  background: #dfe7dc;
+}
+
+.catering-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 12%;
+  align-items: start;
+}
+
+.catering-label {
+  margin-bottom: 27px;
+}
+
+.catering-label .section-number {
+  color: #788773;
+}
+
+.catering-copy h2 {
+  font-size: clamp(38px, 4.4vw, 58px);
+}
+
+.catering-copy h2 em {
+  color: var(--orange);
+}
+
+.catering-copy > p {
+  max-width: 390px;
+  margin: 21px 0;
+  color: #687066;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.catering-details {
+  max-width: 390px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #c9d1c4;
+}
+
+.catering-details li {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  padding: 10px 0;
+  border-bottom: 1px solid #c9d1c4;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.catering-details span {
+  color: #8b9887;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.catering-section .email-link {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.catering-form {
+  box-shadow: 0 18px 40px rgb(46 73 59 / 8%);
+}
+
 .classes-section {
   padding: clamp(48px, 6vw, 64px) 12%;
   border-top: 1px solid var(--line);
@@ -941,6 +1013,15 @@ body.dish-lightbox-open {
     gap: 7%;
   }
 
+  .catering-inner {
+    gap: 7%;
+  }
+
+  .catering-section {
+    padding-right: 7%;
+    padding-left: 7%;
+  }
+
   .classes-section {
     padding-right: 7%;
     padding-left: 7%;
@@ -1069,6 +1150,18 @@ body.dish-lightbox-open {
 
   .classes-section {
     padding: 40px 6%;
+  }
+
+  .catering-section {
+    padding: 42px 6%;
+  }
+
+  .catering-inner {
+    display: block;
+  }
+
+  .catering-copy {
+    margin-bottom: 22px;
   }
 
   .classes-inner {
