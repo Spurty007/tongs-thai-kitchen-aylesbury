@@ -19,9 +19,10 @@ sudo cp -a index.html style scripts images /var/www/tongs-thai-kitchen/
 sudo chown -R www-data:www-data /var/www/tongs-thai-kitchen
 ```
 
-The booking and cooking-class forms open the visitor's email application with
-the completed inquiry details. Apache does not require any application runtime
-or database for this site.
+The booking, catering, and cooking-class forms generate copyable inquiry text.
+Visitors can text +44 7565 950668 or paste the text into their own
+email app for tongs.thai.kitchen.aylesbury@gmail.com. Apache does not require
+any application runtime or database for this site.
 
 ## Dish photos
 

@@ -665,6 +665,12 @@ h2 em {
   text-decoration: none;
 }
 
+.email-link a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .booking-form {
   padding: clamp(20px, 2.5vw, 28px);
   background: var(--paper);
@@ -750,6 +756,47 @@ h2 em {
 
 .form-note a {
   color: var(--green);
+}
+
+.booking-form.is-complete > :not(.form-status):not(.inquiry-output) {
+  display: none;
+}
+
+.booking-form.is-complete {
+  min-height: 0;
+}
+
+.inquiry-output {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e3e1d8;
+}
+
+.inquiry-output-instructions {
+  margin: 0 0 10px;
+  color: #465447;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.inquiry-output-text {
+  width: 100%;
+  min-height: 190px;
+  margin-bottom: 9px;
+  padding: 11px;
+  border: 1px solid #e3e1d8;
+  background: #fffefa;
+  color: var(--ink);
+  font: 400 11px/1.55 var(--sans);
+  resize: vertical;
+}
+
+.inquiry-copy-button {
+  width: 100%;
+  border: 0;
+  background: var(--green);
+  color: #fff;
+  cursor: pointer;
 }
 
 .dish-gallery-section {
