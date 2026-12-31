@@ -150,11 +150,38 @@ document.addEventListener("keydown", (event) => {
 
 const inquiryForms = document.querySelectorAll(".inquiry-form");
 
+const inquiryEmailAddress = "tongs.thai.kitchen.aylesbury@gmail.com";
+const inquiryMobileNumber = "+44 7565 950668";
+
+async function copyInquiryText(textarea, copyButton, formStatus) {
+  let copied = false;
+
+  try {
+    await navigator.clipboard.writeText(textarea.value);
+    copied = true;
+  } catch {
+    textarea.focus();
+    textarea.select();
+    copied = document.execCommand("copy");
+  }
+
+  if (copied) {
+    copyButton.textContent = "Copied";
+    formStatus.textContent = "Request copied. Paste it into a text message or your email app.";
+  } else {
+    formStatus.textContent =
+      "Automatic copy was unavailable. Select the text below and copy it manually.";
+    textarea.focus();
+    textarea.select();
+  }
+}
+
 inquiryForms.forEach((form) => {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 
     const formStatus = form.querySelector(".form-status");
+    const existingOutput = form.querySelector(".inquiry-output");
     const formData = new FormData(form);
     const isClassInquiry = form.dataset.inquiryType === "cooking-class";
     const isCateringInquiry = form.dataset.inquiryType === "catering";
@@ -173,12 +200,50 @@ inquiryForms.forEach((form) => {
       "Note:",
       formData.get("notes") || "None",
     ].join("\n");
+    const copyableText = [
+      `Text: ${inquiryMobileNumber}`,
+      `Email to: ${inquiryEmailAddress}`,
+      `Subject: ${subject}`,
+      "",
+      body,
+    ].join("\n");
 
+    let output = existingOutput;
+    if (!output) {
+      output = document.createElement("div");
+      output.className = "inquiry-output";
+
+      const instructions = document.createElement("p");
+      instructions.className = "inquiry-output-instructions";
+      instructions.textContent =
+        `Copy this request, then text ${inquiryMobileNumber}, or paste it into your own email app and send it to ${inquiryEmailAddress}.`;
+
+      const textarea = document.createElement("textarea");
+      textarea.className = "inquiry-output-text";
+      textarea.readOnly = true;
+      textarea.setAttribute("aria-label", "Copyable inquiry text");
+      textarea.rows = 10;
+
+      const copyButton = document.createElement("button");
+      copyButton.className = "button inquiry-copy-button";
+      copyButton.type = "button";
+      copyButton.textContent = "Copy request";
+      copyButton.addEventListener("click", () => {
+        copyInquiryText(textarea, copyButton, formStatus);
+      });
+
+      output.append(instructions, textarea, copyButton);
+      formStatus.insertAdjacentElement("afterend", output);
+    }
+
+    const textarea = output.querySelector(".inquiry-output-text");
+    const copyButton = output.querySelector(".inquiry-copy-button");
+    textarea.value = copyableText;
+    copyButton.textContent = "Copy request";
     formStatus.textContent =
-      "Your email app will open with the inquiry details ready to send.";
-    window.location.href =
-      `mailto:tongs.thai.kitchen.aylesbury@gmail.com` +
-      `?subject=${encodeURIComponent(subject)}` +
-      `&body=${encodeURIComponent(body)}`;
+      "Your copyable request is ready below.";
+    output.hidden = false;
+    form.classList.add("is-complete");
+    output.scrollIntoView({ block: "nearest", behavior: "smooth" });
   });
 });
